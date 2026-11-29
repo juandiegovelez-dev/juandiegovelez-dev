@@ -8,12 +8,6 @@
   digitales de principio a fin.
 </p>
 
-<p align="center">
-  <a href="https://juandiegovelez.dev">Portfolio</a>
-  ·
-  <a href="mailto:juandiegovelez.dev@gmail.com">Email</a>
-</p>
-
 ---
 
 ### Sobre mí
